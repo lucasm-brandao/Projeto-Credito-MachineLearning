@@ -3,6 +3,7 @@
 *.db
 *.csv
 *.xlsx
+*.sql
 
 # Ambientes Virtuais e Cache do Python
 venv/
