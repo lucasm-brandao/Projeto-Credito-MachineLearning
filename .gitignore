@@ -1,0 +1,14 @@
+# Dados (Arquivos pesados e sensíveis)
+*.sqlite
+*.db
+*.csv
+*.xlsx
+
+# Ambientes Virtuais e Cache do Python
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Configurações do VS Code
+.vscode/
