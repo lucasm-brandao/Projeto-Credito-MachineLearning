@@ -72,4 +72,4 @@ O modelo apresenta um comportamento **conservador**:
 3. Execute o notebook: `jupyter notebook analise_credito.ipynb`
 
 ---
-[cite_start]Desenvolvido por [Lucas de Moraes Brandão](https://www.linkedin.com/in/lucas-mbrandao/) - Estudante de Ciência da Computação @ **UFRJ**[cite: 1, 8].
+Desenvolvido por [Lucas de Moraes Brandão](https://www.linkedin.com/in/lucas-mbrandao/) - Estudante de Ciência da Computação **UFRJ**
